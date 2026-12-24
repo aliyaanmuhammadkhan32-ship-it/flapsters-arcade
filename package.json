@@ -1,0 +1,12 @@
+{
+  "name": "flapsters-arcade-server",
+  "version": "1.0.0",
+  "description": "Real-time multiplayer + creator coin rewards backend for Flapsters",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  }
+}
